@@ -1,0 +1,13 @@
+{
+ "clip": null,
+ "ten": null,
+ "doan": [],
+ "mat": {"sang": 1.0, "net": "5:5:0.6:5:5:0", "khung": "tu-dong", "tam": [600, 700], "bu_lech": "tu-dong"},
+ "sua_moc": [],
+ "chu_da_xem": [],
+ "giua": 1,
+ "tu_cuoi": 1, "tu_cuoi_da_xem": [],
+ "dong": [],
+ "nhac": {"file": null, "tu": 0, "thap_hon": 5.5, "ha": []},
+ "sfx": []
+}

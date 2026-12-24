@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Montserrat;src:url(/font/Montserrat-wght.ttf);font-weight:100 900}body{margin:0;background:#000}canvas{display:block}#gl{display:none}</style>
+<canvas id=gl width=1080 height=1920></canvas><canvas id=ra width=1080 height=1920></canvas>
+<script type=module>
+await document.fonts.load('600 50px Montserrat','ạẵ');await document.fonts.load('800 50px Montserrat','ạẵ');
+const doc=async(f,d)=>{const r=await fetch('/bai/_tam/'+f);return r.ok?r.json():d};
+window.VIDEO=await doc('video-ra.json',{});window.MOC=await doc('moc-ra.json',[]);window.CHU=await doc('chu.json',[]);
+const [C,K]=await Promise.all([import('/canh.js'),import('/may/khung.js')]);
+window.khung=(f,N)=>K.khung(C,f,N);window.tuDo=n=>K.tuDo(C,n);window.soTrang=C.SO_TRANG;window.san=true;
+</script>

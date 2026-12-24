@@ -1,0 +1,8 @@
+// THÊU, cảnh khởi đầu: một cành mọc sau vai, một cành trước ngực, lớn dần theo cả bài; cụm từ khoá thêu bằng chỉ vàng.
+// Sửa: đổi hoa và màu chỉ theo thương hiệu, dời cành về phía trống của khung, thêm một cảnh giải thích (soiGom).
+import {theu,vat,hoa,la,cuong,nu,chuTheu,chuNho,toiDuoi,CHI} from '/bai/_tam/style/theu.js';import {CHU,DAI,nen,nguoi,ra,dungCanh} from '/bai/_tam/style/bo.js';
+const sau=vat('sau',11,g=>{cuong(g,[[1100,1000],[1040,700],[930,420],[690,190]],11,CHI.la);la(g,1010,690,-2.5,190,46,CHI.la);la(g,960,520,-.55,150,40,CHI.la2);la(g,890,400,-2.95,170,42,CHI.la2)}),nuS=vat('nuS',13,g=>nu(g,690,190,-2.75,120,CHI.trong,CHI.ngoai,CHI.la)),
+ truoc=vat('truoc',21,g=>{cuong(g,[[1120,1720],[1090,1560],[1010,1450],[930,1280]],12,CHI.la);la(g,1010,1470,2.6,230,56,CHI.la);la(g,1060,1560,-1.9,250,58,CHI.la2)}),h1=vat('h1',22,g=>hoa(g,925,1255,190,{trong:CHI.trong,ngoai:CHI.ngoai,xoay:.3})),h2=vat('h2',23,g=>hoa(g,1030,1560,125,{trong:CHI.trong2,ngoai:CHI.ngoai2,xoay:.1,nhuy:'#3A1420'}));
+const d=Math.min(DAI,20),k=p=>.2+(d-.6)*p; // mọc xong trong 20 giây đầu rồi đứng yên
+export const ve=dungCanh(t=>{nen(t);theu(t,'sau',[{o:sau,tu:k(0),den:k(.4)},{o:nuS,tu:k(.5),den:k(.75)}],{bong:[3,9,12,.5]});nguoi(t);toiDuoi(.62);theu(t,'truoc',[{o:truoc,tu:k(.05),den:k(.35)}]);theu(t,'h1',[{o:h1,tu:k(.3),den:k(.65)}]);theu(t,'h2',[{o:h2,tu:k(.6),den:k(1)}]);
+ for(const L of CHU){const a=ra(t,L.a-.12,L.b);if(a<=0)continue;const n=L.w.filter(w=>w.do||w.dam),i=L.w.findIndex(w=>w.do||w.dam),thuong=i<0?L.w:L.w.slice(0,i),dai=n.map(w=>w.c).join(' ').length;if(thuong.length)chuNho(t,thuong,64,1312,thuong.map(w=>w.c).join(' ').length>18?60:72,{a});if(n.length)chuTheu(t,n,60,1465,Math.min(135,1500/Math.max(dai,1)),{a})}});
