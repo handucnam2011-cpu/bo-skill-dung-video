@@ -12,6 +12,8 @@ Bảy kiểu dựng cho clip một người nói trước máy, quay dọc. Bạ
 | Máy chiếu | Phòng tối, ảnh chiếu lên tường sau lưng | Ảnh, clip bạn có quyền dùng |
 | Sa bàn | Quân gỗ, hộp đồng 3D trên bàn trước ngực | Blender |
 
+> **Chỉ chạy trên Mac chip Apple, chưa có bản Windows.** Miễn phí, không được bán lại.
+
 ## Bắt đầu
 1. Giải nén ra một chỗ cố định, ví dụ thư mục Tài liệu. Giữ nguyên cấu trúc bên trong. Thư mục `.claude` bị ẩn trong Finder, nhấn Cmd+Shift+dấu chấm để thấy.
 2. Mở Claude Code **ngay trong thư mục này**, để Claude thấy hai skill.
@@ -46,6 +48,7 @@ Clip gốc chỉ được đọc. Video ra nằm ở `bai/<TÊN>/`.
 - **Thời gian:** trên M1 16 GB, một video 30 giây chụp và xuất khoảng 3–5 phút, chưa kể lúc viết cảnh và sửa.
 - **Nhạc, tiếng động:** không kèm vì giấy phép, xem `am-thanh/DOC_TRUOC.md`. Không có thì máy vẫn dựng.
 - **Dữ liệu của bạn:** cắt, nhận chữ và dựng chạy trên máy bạn. Claude Code có đọc lời thoại và ảnh thử để làm việc, nên những thứ đó được gửi tới Claude.
+- **Giấy phép:** dùng miễn phí, **không được bán bộ skill này**. Xem `GIAY_PHEP.md`.
 - **Phông chữ:** đều theo giấy phép OFL, file giấy phép nằm cạnh phông.
 
 ## Lỗi hay gặp
